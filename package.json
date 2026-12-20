@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-web-watch-gas",
+  "private": true,
+  "description": "練習用の架空書店サイトを1日1回だけ見て、価格・在庫の変化をシートに記録し、変化があったときだけSlackに知らせる（GAS）",
+  "scripts": {
+    "test": "node test/run.js",
+    "push": "clasp push",
+    "lint": "eslint",
+    "format": "prettier --write \"src/**/*.{gs,json}\" \"test/**/*.js\" eslint.config.js",
+    "format:check": "prettier --check \"src/**/*.{gs,json}\" \"test/**/*.js\" eslint.config.js"
+  },
+  "author": "HRN",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3"
+  }
+}
