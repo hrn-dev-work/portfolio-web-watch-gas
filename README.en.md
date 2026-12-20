@@ -31,7 +31,7 @@ It is a sample for people who check the same pages every morning. The only targe
 | Measure | Detail |
 |---|---|
 | Practice site confirmed | The home page says "This is a demo website for web scraping purposes" and "Prices and ratings here were randomly assigned" (checked December 2026) |
-| robots.txt | None was found in December 2026. In real projects, robots.txt and terms are checked first, and forbidden sites are not fetched |
+| robots.txt | None exists (404 Not Found, checked December 2026). In real projects, robots.txt and terms are checked first, and forbidden sites are not fetched |
 | Interval | 3 seconds between pages (cannot be set lower) |
 | Minimal pages | Once a day, 3 list pages; no detail pages |
 | Prefer APIs/RSS | Official APIs, RSS or CSV exports are proposed first when available |
