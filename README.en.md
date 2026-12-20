@@ -7,7 +7,13 @@
 Google Apps Script visits fixed web pages once a day, **records title, price and stock in a spreadsheet**, and **posts to Slack only when something changed** since the previous day.
 It is a sample for people who check the same pages every morning. The only target is **[Books to Scrape](https://books.toscrape.com/)**, a fictional bookstore published for scraping practice.
 
-<!-- Measured result and screenshots are added after a real run -->
+**Measured on a real run**: 3 pages / 60 books fetched and recorded in **7.4 s** with a 3-second gap between pages (first run). After the trial menu shifted 2 previous prices, the second run took **8 s**, found 2 price drops, and wrote the message it would have sent to the "通知ログ" (notification log) sheet (December 2026).
+
+| Target page (practice site) | "最新" (latest) sheet, changed rows colored | "通知ログ" (message that would have been sent) |
+|---|---|---|
+| ![Practice site list page](docs/screenshots/1-target-site.png) | ![Latest sheet with 2 price drops in green](docs/screenshots/2-latest.png) | ![Notification log in test mode](docs/screenshots/3-notice-log.png) |
+
+Nothing was posted to Slack. Test mode is the default, and the message is kept in the 通知ログ sheet instead.
 
 ## What it does
 
